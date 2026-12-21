@@ -112,8 +112,8 @@ The following includes technologies I have worked with and technologies I am act
   - Five-course specialization
   - Completed December 15, 2026
 
-- **Learning PowerShell**
-  - LinkedIn Learning
+- **[Learning PowerShell](https://github.com/santana-io/learning-journal/blob/main/courses/learning-powershell.md)**
+  - LinkedIn Learning · Instructor: Matt Hester
   - Completed November 30, 2026
 
 ### In Progress
