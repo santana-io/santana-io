@@ -6,15 +6,17 @@
 
 I'm transitioning into information technology after 18 years as a professional barber. Throughout my career, I've developed strong communication, customer service, problem-solving, and interpersonal skills.
 
-I'm now combining that experience with hands-on technical training, focusing on IT support, networking, systems administration, and infrastructure.
+I'm now combining that experience with hands-on technical training, focusing on IT support, networking, systems administration, automation, and infrastructure.
 
 My goal is to develop practical technical skills, demonstrate them through real projects, and build a successful career in IT.
 
 ## Currently Working On
 
-- CompTIA A+ certification preparation
+- CompTIA A+ Core 1 and Core 2 certification preparation
 - Windows and Linux administration
 - IT support and troubleshooting
+- IT Service Management (ITSM)
+- Active Directory and enterprise user administration
 - Networking fundamentals
 - PowerShell and Bash scripting
 - Building a personal homelab
@@ -23,39 +25,86 @@ My goal is to develop practical technical skills, demonstrate them through real 
 
 | Repository | Focus | Status |
 |---|---|---|
-| [Learning Journal](https://github.com/santana-io/learning-journal) | Technical education and progress | Ongoing |
-| Windows Help Desk Labs | Troubleshooting and simulated support tickets | Planned |
-| Active Directory Homelab | Enterprise identity and user administration | Planned |
-| Networking Labs | Network configuration and diagnostics | Planned |
-| IT Automation Toolkit | PowerShell and Bash utilities | Planned |
-| Linux Administration Labs | Linux system administration | Planned |
-| Personal Homelab | Infrastructure and self-hosted services | Planned |
+| [Learning Journal](https://github.com/santana-io/learning-journal) | Technical education and professional development | Ongoing |
+| Windows Help Desk Labs | Troubleshooting, ITSM, ticketing systems, and Microsoft 365 | Planned |
+| Active Directory Homelab | Windows Server, domain administration, users, and Group Policy | Planned |
+| Networking Labs | Network configuration, routing, and diagnostics | Planned |
+| IT Automation Toolkit | PowerShell and Bash scripts | Planned |
+| Personal Homelab | Linux administration, virtualization, infrastructure, and self-hosted services | Planned |
 
 ## Technologies & Skills
 
+The following includes technologies I have worked with and technologies I am actively learning or planning to explore through hands-on labs.
+
 ### Operating Systems
+
 - Windows 11
-- Fedora Linux (Asahi Remix)
+- Windows Server
+- Fedora Asahi Remix
+- Ubuntu Linux
 - macOS
 
-### Networking
-- TCP/IP fundamentals
-- DNS and DHCP
-- VPN and remote access
-- Network diagnostics
-- Wake-on-LAN
+### IT Support & Service Management
 
-### Command Line & Development
+- IT troubleshooting methodology
+- IT Service Management (ITSM)
+- Incident management
+- Help desk ticketing workflows
+- ServiceNow
+- Jira Service Management
+- osTicket
+- GLPI
+- Microsoft 365
+- Remote desktop support
+
+### Identity & Systems Administration
+
+- Active Directory Domain Services
+- User and group management
+- Group Policy
+- Password resets and account management
+- File system permissions
+- Windows and Linux services
+- System monitoring and diagnostics
+
+### Networking
+
+- TCP/IP fundamentals
+- IPv4 addressing and subnetting
+- DNS and DHCP
+- Network diagnostics and troubleshooting
+- Routing and switching fundamentals
+- VPN and remote access
+- Wake-on-LAN
+- Network infrastructure
+
+### Command Line & Automation
+
 - PowerShell
 - Bash
+- Windows Command Prompt
+- Linux terminal
 - Git and GitHub
 - Visual Studio Code
 
+### Infrastructure & Virtualization
+
+- Oracle VirtualBox
+- Virtual machines and snapshots
+- Dual-boot operating systems
+- Linux system administration
+- Containers
+- Home server administration
+- Self-hosted services
+- Backup and recovery
+
 ### Artificial Intelligence
+
 - AI-assisted productivity
 - Prompt engineering fundamentals
 - Responsible AI use
 - AI-assisted technical workflows
+- AI-assisted automation and documentation
 
 ## Certifications & Professional Development
 
@@ -72,13 +121,41 @@ My goal is to develop practical technical skills, demonstrate them through real 
 
 ### In Progress
 
-- CompTIA A+
+- CompTIA A+ Core 1 and Core 2
 
-### Planned
+### Additional Training Roadmap
+
+- Google AI Professional Certificate
+- Google IT Support Professional Certificate
+- PowerShell: Step by Step
+- ServiceNow training
+- Atlassian ITSM Professional Certificate
+- Jira Service Management
+- Microsoft 365 Basics
+- Active Directory Fundamentals for Tech Support
+- Active Directory Homelab with VirtualBox
+- Service desk simulation and practical troubleshooting
+
+### Future Certifications
 
 - CompTIA Network+
 - CompTIA Security+
 - Microsoft Azure certifications
+
+## Hands-On Learning
+
+My practical training focuses on applying technical knowledge through:
+
+- Realistic help desk troubleshooting scenarios
+- Simulated IT support tickets
+- Virtual enterprise environments
+- Network configuration and diagnostics
+- Windows and Linux administration
+- Automation and scripting
+- Personal infrastructure projects
+- Technical documentation
+
+Each lab is intended to document the objective, environment, troubleshooting process, implementation, verification, and lessons learned.
 
 ## My Approach
 
