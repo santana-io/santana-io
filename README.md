@@ -110,7 +110,7 @@ The following includes technologies I have worked with and technologies I am act
 - **[Google AI Essentials](https://coursera.org/verify/specialization/A6W1DLHYS9PQ)**
   - Google / Coursera
   - Five-course specialization
-  - Completed December 15, 2026
+  - Completed December 15, 2026 · [Credly Badge](https://www.credly.com/badges/543b869a-8d19-48ca-a59f-8179e908f0db)
 
 - **[Learning PowerShell](https://docs.google.com/document/d/157YiZpMcqH31-1WhAtfKL_nORcu29-ZKP1byCHdULl0/edit?usp=drive_link)**
   - LinkedIn Learning · Instructor: Matt Hester
