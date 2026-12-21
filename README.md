@@ -27,7 +27,7 @@ My goal is to develop practical technical skills, demonstrate them through real 
 |---|---|---|
 | [Learning Journal](https://github.com/santana-io/learning-journal) | Technical education and professional development | Ongoing |
 | Windows Help Desk Labs | Troubleshooting, ITSM, ticketing systems, and Microsoft 365 | Planned |
-| Active Directory Homelab | Windows Server, domain administration, users, and Group Policy | Planned |
+| Active Directory Homelab | Windows Server, domain administration, users, Group Policy, and Jira Service Management ticketing | Planned |
 | Networking Labs | Network configuration, routing, and diagnostics | Planned |
 | IT Automation Toolkit | PowerShell and Bash scripts | Planned |
 | Personal Homelab | Linux administration, virtualization, infrastructure, and self-hosted services | Planned |
@@ -76,7 +76,7 @@ The following includes technologies I have worked with and technologies I am act
 - Routing and switching fundamentals
 - VPN and remote access
 - Wake-on-LAN
-- Network infrastructure
+- Network hardware: routers, switches, cabling, and Wi-Fi
 
 ### Command Line & Automation
 
@@ -92,7 +92,6 @@ The following includes technologies I have worked with and technologies I am act
 - Oracle VirtualBox
 - Virtual machines and snapshots
 - Dual-boot operating systems
-- Linux system administration
 - Containers
 - Home server administration
 - Self-hosted services
@@ -100,11 +99,9 @@ The following includes technologies I have worked with and technologies I am act
 
 ### Artificial Intelligence
 
-- AI-assisted productivity
+- AI-assisted productivity, technical workflows, automation, and documentation
 - Prompt engineering fundamentals
 - Responsible AI use
-- AI-assisted technical workflows
-- AI-assisted automation and documentation
 
 ## Certifications & Professional Development
 
@@ -130,17 +127,18 @@ The following includes technologies I have worked with and technologies I am act
 - PowerShell: Step by Step
 - ServiceNow training
 - Atlassian ITSM Professional Certificate
-- Jira Service Management
+- Jira Service Management training
 - Microsoft 365 Basics
 - Active Directory Fundamentals for Tech Support
-- Active Directory Homelab with VirtualBox
 - Service desk simulation and practical troubleshooting
 
 ### Future Certifications
 
 - CompTIA Network+
 - CompTIA Security+
-- Microsoft Azure certifications
+- Microsoft Azure Fundamentals (AZ-900)
+- Microsoft Azure Administrator Associate (AZ-104)
+- Microsoft Cloud and AI Security Engineer Associate (SC-500)
 
 ## Hands-On Learning
 
@@ -166,4 +164,3 @@ My portfolio serves as a living record of my technical development, practical ex
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/pssantana/)
-- [GitHub](https://github.com/santana-io)
