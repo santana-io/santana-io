@@ -116,10 +116,10 @@ The following includes technologies I have worked with and technologies I am act
   - LinkedIn Learning · Instructor: Matt Hester
   - Completed November 30, 2026 · [Certificate](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=sharing)
 
-- [**Welcome to ServiceNow**](https://learning.servicenow.com)
-  - ServiceNow University · 4 hours
-  - Skills: instance navigation, lists & filters, forms, ITSM / ITIL basics
-  - Completed December 21, 2026 · [Badge](https://learning.servicenow.com/x_snc_nl_lxp_recog_ShareOnSocialMedia.do?lxp_sys_id=701249bd47d513544f97dc84f16d4356&lxp_type=achievement)
+- [**Micro-Certification - Welcome to ServiceNow**](https://www.credly.com/badges/5dd4a8be-fdbc-49b3-abd9-5e095c679d1b)
+  - ServiceNow University · 4-hour course + certification exam
+  - Skills: incident management, list filtering & bulk editing, comments vs. work notes, knowledge management, dashboards
+  - Completed December 22, 2026 · [Credly Badge](https://www.credly.com/badges/5dd4a8be-fdbc-49b3-abd9-5e095c679d1b) · [Course Badge](https://learning.servicenow.com/lxp?id=nl_public&user=pssantana7664569)
 
 ### In Progress
 
