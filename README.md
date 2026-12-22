@@ -116,6 +116,11 @@ The following includes technologies I have worked with and technologies I am act
   - LinkedIn Learning · Instructor: Matt Hester
   - Completed November 30, 2026 · [Certificate](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=sharing)
 
+- [**Welcome to ServiceNow**](https://learning.servicenow.com)
+  - ServiceNow University · 4 hours
+  - Skills: instance navigation, lists & filters, forms, ITSM / ITIL basics
+  - Completed December 21, 2026 · [Badge](https://learning.servicenow.com/x_snc_nl_lxp_recog_ShareOnSocialMedia.do?lxp_sys_id=701249bd47d513544f97dc84f16d4356&lxp_type=achievement)
+
 ### In Progress
 
 - CompTIA A+ Core 1 and Core 2
@@ -138,6 +143,7 @@ The following includes technologies I have worked with and technologies I am act
 - CompTIA Security+
 - Microsoft Azure Fundamentals (AZ-900)
 - Microsoft Azure Administrator Associate (AZ-104)
+- Microsoft Identity and Access Administrator Associate (SC-300)
 - Microsoft Cloud and AI Security Engineer Associate (SC-500)
 
 ## Hands-On Learning
