@@ -30,7 +30,7 @@ My goal is to develop practical technical skills, demonstrate them through real 
 | Active Directory Homelab | Windows Server, domain administration, users, Group Policy, and Jira Service Management ticketing | Planned |
 | Networking Labs | Network configuration, routing, and diagnostics | Planned |
 | IT Automation Toolkit | PowerShell and Bash scripts | Planned |
-| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Linux administration, virtualization, infrastructure, and self-hosted services | Planned |
+| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Linux administration, virtualization, infrastructure, and self-hosted services | Ongoing |
 
 ## Technologies & Skills
 
