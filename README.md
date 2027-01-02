@@ -19,18 +19,18 @@ My goal is to develop practical technical skills, demonstrate them through real 
 - Active Directory and enterprise user administration
 - Networking fundamentals
 - PowerShell and Bash scripting
-- Building a personal homelab
+- Hardening and expanding a bare-metal Proxmox VE homelab
 
 ## Technical Portfolio
 
 | Repository | Focus | Status |
 |---|---|---|
+| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Proxmox VE (bare-metal Type 1), Debian Linux, SSH hardening, least-privilege IAM, and self-hosted services | Ongoing |
 | [Learning Journal](https://github.com/santana-io/learning-journal) | Technical education and professional development | Ongoing |
 | Windows Help Desk Labs | Troubleshooting, ITSM, ticketing systems, and Microsoft 365 | Planned |
 | Active Directory Homelab | Windows Server, domain administration, users, Group Policy, and Jira Service Management ticketing | Planned |
 | Networking Labs | Network configuration, routing, and diagnostics | Planned |
 | IT Automation Toolkit | PowerShell and Bash scripts | Planned |
-| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Linux administration, virtualization, infrastructure, and self-hosted services | Ongoing |
 
 ## Technologies & Skills
 
@@ -40,6 +40,7 @@ The following includes technologies I have worked with and technologies I am act
 
 - Windows 11
 - Windows Server
+- Debian Linux
 - Fedora Asahi Remix
 - Ubuntu Linux
 - macOS
@@ -63,6 +64,8 @@ The following includes technologies I have worked with and technologies I am act
 - User and group management
 - Group Policy
 - Password resets and account management
+- Least-privilege access (`sudo`, non-root administration)
+- SSH key-based authentication and server hardening
 - File system permissions
 - Windows and Linux services
 - System monitoring and diagnostics
@@ -89,6 +92,7 @@ The following includes technologies I have worked with and technologies I am act
 
 ### Infrastructure & Virtualization
 
+- Proxmox VE (bare-metal Type 1 hypervisor)
 - Oracle VirtualBox
 - Virtual machines and snapshots
 - Dual-boot operating systems
@@ -112,11 +116,11 @@ The following includes technologies I have worked with and technologies I am act
   - Five-course specialization
   - Completed December 15, 2026 · [Credly Badge](https://www.credly.com/badges/543b869a-8d19-48ca-a59f-8179e908f0db)
 
-- **[Learning PowerShell](https://docs.google.com/document/d/157YiZpMcqH31-1WhAtfKL_nORcu29-ZKP1byCHdULl0/edit?usp=drive_link)**
+- **[Learning PowerShell](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=sharing)**
   - LinkedIn Learning · Instructor: Matt Hester
   - Completed November 30, 2026 · [Certificate](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=sharing)
 
-- [**Micro-Certification - Welcome to ServiceNow**](https://www.credly.com/badges/5dd4a8be-fdbc-49b3-abd9-5e095c679d1b)
+- **[Micro-Certification - Welcome to ServiceNow](https://www.credly.com/badges/5dd4a8be-fdbc-49b3-abd9-5e095c679d1b)**
   - ServiceNow University · 4-hour course + certification exam
   - Skills: incident management, list filtering & bulk editing, comments vs. work notes, knowledge management, dashboards
   - Completed December 22, 2026 · [Credly Badge](https://www.credly.com/badges/5dd4a8be-fdbc-49b3-abd9-5e095c679d1b) · [Course Badge](https://learning.servicenow.com/lxp?id=nl_public&user=pssantana7664569)
