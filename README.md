@@ -25,7 +25,7 @@ My goal is to develop practical technical skills, demonstrate them through real 
 
 | Repository | Focus | Status |
 |---|---|---|
-| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Proxmox VE (bare-metal Type 1), Debian Linux, SSH hardening, least-privilege IAM, and self-hosted services | Ongoing |
+| [Personal Homelab](https://github.com/santana-io/personal-homelab) | Proxmox VE (bare-metal Type 1), Debian Linux, SSH hardening, least-privilege IAM, unprivileged LXC containers, NVIDIA GPU passthrough, and self-hosted services (Jellyfin) | Ongoing |
 | [Learning Journal](https://github.com/santana-io/learning-journal) | Technical education and professional development | Ongoing |
 | Windows Help Desk Labs | Troubleshooting, ITSM, ticketing systems, and Microsoft 365 | Planned |
 | Active Directory Homelab | Windows Server, domain administration, users, Group Policy, and Jira Service Management ticketing | Planned |
@@ -67,7 +67,8 @@ The following includes technologies I have worked with and technologies I am act
 - Least-privilege access (`sudo`, non-root administration)
 - SSH key-based authentication and server hardening
 - File system permissions
-- Windows and Linux services
+- Windows and Linux services (`systemd`)
+- Linux package management, `udev` rules, and DKMS driver management
 - System monitoring and diagnostics
 
 ### Networking
@@ -93,12 +94,13 @@ The following includes technologies I have worked with and technologies I am act
 ### Infrastructure & Virtualization
 
 - Proxmox VE (bare-metal Type 1 hypervisor)
+- Unprivileged Linux containers (LXC)
+- GPU passthrough and hardware transcoding (NVIDIA NVENC)
 - Oracle VirtualBox
 - Virtual machines and snapshots
 - Dual-boot operating systems
-- Containers
 - Home server administration
-- Self-hosted services
+- Self-hosted services (Jellyfin)
 - Backup and recovery
 
 ### Artificial Intelligence
